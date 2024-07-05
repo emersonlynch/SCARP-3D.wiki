@@ -16,8 +16,8 @@ In order to calculate the 3D offset of your own geomorphic piercing points, you 
 I have included a script to calculate the strike and dip of a fault plane from surveyed scarp midpoints: fault-plane-regression.R
 
 To account for the uncertainty in profile selection, I had other members of my lab select the points they would include in each regression. The script to share 3D plots of your profiles is here: profile-viewer.Rmd
->> knit to html to share with others
->> instructions are included for others to install the required tools for viewing the 3D plots
+* knit to html to share with others
+* instructions are included for others to install the required tools for viewing the 3D plots
 
 The script to calculate 3D offset is here: SCARP-3D.R
 
