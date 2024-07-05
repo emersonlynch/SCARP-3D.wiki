@@ -1,6 +1,9 @@
 README for SCARP-3D
+
 Script Calculating displAcements of lineaR Profiles in 3D
+
 By Emerson Lynch
+
 Updated July 5, 2024
 
 This repository contains everything needed to recreate the 3D offset calculations of Lynch et al. (in revision)
